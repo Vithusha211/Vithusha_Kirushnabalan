@@ -1,0 +1,40 @@
+/* src/styles/Navbar.css */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #2b86c5 0%, #1f73ab 100%);
+  padding: 12px 28px;
+  display: flex;
+  justify-content: center;
+  color: white;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(15, 48, 88, 0.2);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+nav .cart-count {
+  background-color: #ff6b6b;
+  padding: 2px 7px;
+  border-radius: 50%;
+  font-size: 12px;
+  vertical-align: super;
+  margin-left: 5px;
+}

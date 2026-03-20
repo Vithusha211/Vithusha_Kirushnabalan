@@ -1,0 +1,49 @@
+/* src/styles/Checkout.css */
+.checkout-container {
+  max-width: 580px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(180deg, #ffffff 0%, #f4faff 100%);
+  border-radius: 16px;
+  border: 1px solid #d6e7fb;
+  box-shadow: 0 12px 26px rgba(17, 72, 112, 0.12);
+}
+
+.checkout-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1f4c78;
+}
+
+.checkout-container input,
+.checkout-container textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #aac7e7;
+  background: #f9fbff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.checkout-container input:focus,
+.checkout-container textarea:focus {
+  border-color: #6aa7df;
+  box-shadow: 0 0 0 4px rgba(96, 167, 223, 0.16);
+}
+
+.checkout-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #24a057 0%, #1f7f3f 100%);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(29, 92, 65, 0.3);
+}
+
+.checkout-container button:hover {
+  background: linear-gradient(135deg, #1f8d4f 0%, #1a6f3c 100%);
+}

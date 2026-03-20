@@ -1,0 +1,31 @@
+/* src/styles/Home.css */
+.home-container {
+  padding: 20px;
+  background: rgba(255,255,255,0.5);
+  border: 1px solid #d3e8ff;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(30,80,130,0.12);
+}
+
+.search-filter {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-grid .product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-grid .product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(20, 90, 150, 0.18);
+}

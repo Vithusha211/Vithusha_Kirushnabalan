@@ -1,0 +1,49 @@
+/* src/styles/Register.css */
+.register-container {
+  max-width: 460px;
+  margin: 100px auto;
+  padding: 34px;
+  background: linear-gradient(180deg, #ffffff 0%, #eef7ff 100%);
+  border: 1px solid #cadbf1;
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(18, 66, 107, 0.14);
+}
+
+.register-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f4f7f;
+}
+
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #b0cbe9;
+  border-radius: 10px;
+  background: #f9fbff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-container input:focus,
+.register-container select:focus {
+  border-color: #5998d4;
+  box-shadow: 0 0 0 4px rgba(89, 152, 212, 0.17);
+}
+
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #367de7 0%, #1f61c4 100%);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.register-container button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(28, 93, 166, 0.3);
+}

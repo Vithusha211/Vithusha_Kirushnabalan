@@ -1,0 +1,57 @@
+/* Styles for orders page */
+.orders-container {
+  padding: 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f9ff 100%);
+  border: 1px solid #d3e6f7;
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(22, 70, 110, 0.1);
+}
+
+.orders-item {
+  border-bottom: 1px solid #dbeaf4;
+  padding: 12px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.orders-item button {
+  background: linear-gradient(135deg, #3782de 0%, #1f5fab 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.orders-item button:hover {
+  transform: translateY(-1px);
+}
+
+.order-detail-box {
+  margin-top: 16px;
+  background: #fcfeff;
+  border: 1px solid #d0e4f2;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.order-detail-box h3 {
+  margin-top: 0;
+  color: #165287;
+}
+
+.order-detail-box button {
+  margin-top: 12px;
+  background-color: #ee5f6e;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.order-detail-box button:hover {
+  background-color: #d83849;
+}
